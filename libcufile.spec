@@ -6,7 +6,7 @@
 
 Name:           libcufile
 Epoch:          1
-Version:        1.19.0.109
+Version:        1.20.0.107
 Release:        1%{?dist}
 Summary:        NVIDIA GPUDirect Storage library (cuFile)
 License:        CUDA Toolkit
@@ -119,6 +119,9 @@ sed -i \
 %{_bindir}/gds_stats
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:1.20.0.107-1
+- Update to 1.20.0.107.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:1.19.0.109-1
 - Update to 1.19.0.109.
 
